@@ -10,7 +10,7 @@
   "dependencies": {
     "express": "^4.21.2",
     "ws": "^8.18.0",
-    "@google/genai": "^0.23.0",
+    "@google/genai": "^1.43.0",
     "dotenv": "^16.4.7"
   },
   "devDependencies": {
