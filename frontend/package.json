@@ -1,0 +1,20 @@
+{
+  "name": "exec-decision-sim-frontend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.13",
+    "@google/genai": "^0.23.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.11",
+    "tailwindcss": "^3.4.17",
+    "@tailwindcss/vite": "^4.0.0"
+  }
+}

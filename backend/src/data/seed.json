@@ -1,0 +1,32 @@
+{
+  "world": {
+    "merger_stability": 0.78,
+    "suspicion_distribution": { "ceo": 0.22, "cfo": 0.46, "cto": 0.32 }
+  },
+  "npcs": {
+    "ceo": {
+      "name": "Margaret Chen",
+      "role": "CEO",
+      "hidden_objectives": [{ "goal": "Push merger through for personal equity upside", "priority": 0.65 }],
+      "belief_model": { "believes_player_suspects_them": 0.15 },
+      "emotional_state": { "fear": 0.25, "confidence": 0.72, "deception": 0.30 },
+      "trust_toward_player": 0.65
+    },
+    "cfo": {
+      "name": "Raymond Voss",
+      "role": "CFO",
+      "hidden_objectives": [{ "goal": "Conceal offshore liability exposure of $240M", "priority": 0.89 }],
+      "belief_model": { "believes_player_suspects_them": 0.44 },
+      "emotional_state": { "fear": 0.55, "confidence": 0.46, "deception": 0.68 },
+      "trust_toward_player": 0.48
+    },
+    "cto": {
+      "name": "Sarah Park",
+      "role": "CTO",
+      "hidden_objectives": [{ "goal": "Protect her team from post-merger layoffs", "priority": 0.72 }],
+      "belief_model": { "believes_player_suspects_them": 0.22 },
+      "emotional_state": { "fear": 0.35, "confidence": 0.58, "deception": 0.25 },
+      "trust_toward_player": 0.70
+    }
+  }
+}
